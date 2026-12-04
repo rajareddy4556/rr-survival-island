@@ -1207,7 +1207,7 @@ function updateDayNight(delta) {
     1
   );
 
-  sun.intensity = .45 + daylight * 2.35;
+  sunlight.intensity = .45 + daylight * 2.35;
   hemisphere.intensity = .55 + daylight * 1.15;
 
   const night = 1 - daylight;
