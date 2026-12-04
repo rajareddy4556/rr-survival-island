@@ -532,7 +532,7 @@ function setupCharacter(gltf) {
   bounds.getSize(size);
 
   // Character height: 1.62 units
-  character.scale.setScalar(1.62 / Math.max(size.y, .001));
+  character.scale.setScalar(1.25 / Math.max(size.y, .001));
 
   const fittedBounds = new THREE.Box3().setFromObject(character);
   character.position.y -= fittedBounds.min.y;
@@ -1151,7 +1151,7 @@ function updatePlayer(delta) {
 // THIRD-PERSON CAMERA
 // ========================================
 
-const cameraOffset = new THREE.Vector3(0, 3, 7);
+const cameraOffset = new THREE.Vector3(0, 4.2, 11);
 
 function updateCamera(delta) {
   if (!playerReady) return;
