@@ -1,14 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>RR Survival Island</title>
-  <link rel="stylesheet" href="./style.css">
-</head>
 
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
 <body>
 
   <canvas id="gameCanvas"></canvas>
@@ -22,7 +29,6 @@
   </div>
 
   <div id="gameUI">
-
     <div class="top-panel">
       <div class="game-title">RR <span>SURVIVAL</span></div>
 
@@ -49,9 +55,9 @@
     <button id="sprintButton">SPRINT</button>
 
     <div class="bottom-hint">EXPLORE • SURVIVE • ESCAPE</div>
-
   </div>
 
   <script type="module" src="./game.js"></script>
+
 </body>
 </html>
