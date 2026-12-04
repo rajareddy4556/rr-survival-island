@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>RR Survival Island</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="loadingScreen">
+    <div class="loading-title">RR SURVIVAL ISLAND</div>
+    <div id="loadingText">Loading survivor...</div>
+    <div class="loading-track">
+      <div class="loading-progress"></div>
+    </div>
+  </div>
+
+  <div id="gameUI">
+
+    <div class="top-panel">
+      <div class="game-title">RR <span>SURVIVAL</span></div>
+
+      <div class="status-panel">
+        <div class="status-label">HEALTH</div>
+        <div class="bar">
+          <div id="healthBar" class="health-fill"></div>
+        </div>
+
+        <div class="status-label">STAMINA</div>
+        <div class="bar">
+          <div id="staminaBar" class="stamina-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="location-label">UNKNOWN ISLAND</div>
+
+    <div id="joystick">
+      <div class="joystick-center"></div>
+      <div id="stick"></div>
+    </div>
+
+    <button id="sprintButton">SPRINT</button>
+
+    <div class="bottom-hint">EXPLORE • SURVIVE • ESCAPE</div>
+
+  </div>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
