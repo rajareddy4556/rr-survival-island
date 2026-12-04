@@ -1,9 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta name="theme-color" content="#101a1d">
+  <meta name="mobile-web-app-capable" content="yes">
+
   <title>RR Survival Island</title>
 
   <link rel="stylesheet" href="./style.css">
@@ -11,50 +15,64 @@
   <script type="importmap">
   {
     "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
     }
   }
   </script>
 </head>
+
 <body>
 
   <canvas id="gameCanvas"></canvas>
 
+  <!-- Loading screen -->
   <div id="loadingScreen">
-    <div class="loading-title">RR SURVIVAL ISLAND</div>
-    <div id="loadingText">Loading survivor...</div>
-    <div class="loading-track">
-      <div class="loading-progress"></div>
+    <div class="loading-content">
+      <div class="loading-logo">RR</div>
+
+      <h1>RR SURVIVAL ISLAND</h1>
+
+      <p>STRANDED. ALONE. SURVIVE.</p>
+
+      <div class="loading-line">
+        <div class="loading-progress"></div>
+      </div>
+
+      <span id="loadingText">INITIALIZING ISLAND...</span>
     </div>
   </div>
 
-  <div id="gameUI">
-    <div class="top-panel">
-      <div class="game-title">RR <span>SURVIVAL</span></div>
-
-      <div class="status-panel">
-        <div class="status-label">HEALTH</div>
-        <div class="bar">
-          <div id="healthBar" class="health-fill"></div>
-        </div>
-
-        <div class="status-label">STAMINA</div>
-        <div class="bar">
-          <div id="staminaBar" class="stamina-fill"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="location-label">UNKNOWN ISLAND</div>
+  <!-- Game controls -->
+  <div id="gameControls">
 
     <div id="joystick">
-      <div class="joystick-center"></div>
       <div id="stick"></div>
     </div>
 
-    <button id="sprintButton">SPRINT</button>
+    <button id="sprintButton">
+      <span>RUN</span>
+    </button>
 
-    <div class="bottom-hint">EXPLORE • SURVIVE • ESCAPE</div>
+  </div>
+
+  <!-- Player status -->
+  <div id="statusPanel">
+
+    <div class="status-item">
+      <span class="status-icon">♥</span>
+      <div class="status-track">
+        <div id="healthBar" class="status-fill health-fill"></div>
+      </div>
+    </div>
+
+    <div class="status-item">
+      <span class="status-icon">⚡</span>
+      <div class="status-track">
+        <div id="staminaBar" class="status-fill stamina-fill"></div>
+      </div>
+    </div>
+
   </div>
 
   <script type="module" src="./game.js"></script>
